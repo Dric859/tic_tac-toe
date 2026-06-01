@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 30px;
+}
+
+/*
+    Create a 3x3 grid.
+*/
+.board {
+    display: grid;
+
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+
+    gap: 5px;
+
+    justify-content: center;
+
+    margin: 20px auto;
+}
+
+/*
+    Individual square.
+*/
+.cell {
+    background: #f0f0f0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 48px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+/*
+    Hover effect.
+*/
+.cell:hover {
+    background: #dddddd;
+}
+
+#status {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+}

@@ -1,0 +1,22 @@
+# Database credentials — NEVER commit
+db_config.php
+
+# macOS system files
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+
+# Server logs
+error_log
+*.log
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+
+# Editor files
+.idea
+.vscode
+*.suo
